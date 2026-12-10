@@ -114,7 +114,8 @@ Telkom University, Indonesia
 | [DATASCAPE 2026](https://github.com/azzyth/datascape-package-condition-classification) | Package condition classification | Macro-F1 | 67 / 90 | [repo](https://github.com/azzyth/datascape-package-condition-classification) |
 | [Kaggle Datathon](https://github.com/azzyth/kaggle-wikipedia-click-prediction) | Wikipedia next-click prediction | Ranking | 126 / 282 | [repo](https://github.com/azzyth/kaggle-wikipedia-click-prediction) |
 | [Kaggle Datathon](https://github.com/azzyth/kaggle-traffic-speed-forecasting) | Traffic speed forecasting | RMSE | 234 / 276 | [repo](https://github.com/azzyth/kaggle-traffic-speed-forecasting) |
-| [JOINTS UGM 2026](https://github.com/azzyth/gempayo) | Earthquake risk & impact | Macro-F1 | submitted | [repo](https://github.com/azzyth/gempayo) |
+| [JOINTS UGM 2026](https://github.com/azzyth/gempayo) | Earthquake risk & impact | Macro-F1 | hackathon | [repo](https://github.com/azzyth/gempayo) |
+| [ADIKARA 2026 Entrepreneurship](https://github.com/azzyth/winter-ikimase) | AlgoEdge XAUUSD M5 EA & backtest | Return | hackathon | [repo](https://github.com/azzyth/winter-ikimase) |
 
 <br/>
 
