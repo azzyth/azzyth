@@ -105,10 +105,10 @@ Telkom University, Indonesia
 
 | Competition | Task | Metric | Result | Repo |
 |:---|:---|:---:|:---:|:---:|
-| [DataVidia 11.0 Task 1](https://github.com/azzyth/datavidia-11/tree/main/task1-tabular) | shipment handling status classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11/tree/main/task1-tabular) |
-| [DataVidia 11.0 Task 2](https://github.com/azzyth/datavidia-11/tree/main/task2-satellite) | Bi-temporal satellite disaster classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11/tree/main/task2-satellite) |
-| [DataVidia 11.0 Task 3](https://github.com/azzyth/datavidia-11/tree/main/task3-cipher) | Stateful cipher program induction | Accuracy@2 | participated | [repo](https://github.com/azzyth/datavidia-11/tree/main/task3-cipher) |
-| [DataVidia 11.0 Task 4](https://github.com/azzyth/datavidia-11/tree/main/task4-panoptic) | Panoptic segmentation under domain shift | Panoptic Quality | participated | [repo](https://github.com/azzyth/datavidia-11/tree/main/task4-panoptic) |
+| [DataVidia 11.0 Task 1](https://github.com/azzyth/datavidia-11) | shipment handling status classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11) |
+| [DataVidia 11.0 Task 2](https://github.com/azzyth/datavidia-11) | Bi-temporal satellite disaster classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11) |
+| [DataVidia 11.0 Task 3](https://github.com/azzyth/datavidia-11) | Stateful cipher program induction | Accuracy@2 | participated | [repo](https://github.com/azzyth/datavidia-11) |
+| [DataVidia 11.0 Task 4](https://github.com/azzyth/datavidia-11) | Panoptic segmentation under domain shift | Panoptic Quality | participated | [repo](https://github.com/azzyth/datavidia-11) |
 | [ADIKARA 2026](https://github.com/azzyth/adikara) | Tweet likes prediction | RMSLE | 20 / 55 | [repo](https://github.com/azzyth/adikara) |
 | [Lomba Data IPB](https://github.com/azzyth/intelligo-ai-course-advisor) | AI course advisor | NDCG@5 | 27 / 42 | [repo](https://github.com/azzyth/intelligo-ai-course-advisor) |
 | [DATASCAPE 2026](https://github.com/azzyth/datascape-package-condition-classification) | Package condition classification | Macro-F1 | 67 / 90 | [repo](https://github.com/azzyth/datascape-package-condition-classification) |
