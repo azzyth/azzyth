@@ -22,7 +22,7 @@
 
 I am a **Machine Learning Engineer** & Data Science student at Telkom University building end-to-end ML systems under real constraints: messy text, imbalanced labels, drifting time series, and zero-leakage validation.
 
-My focus goes beyond the notebook — shipping models into **PostgreSQL, FastAPI, Docker, CI pipelines, and drift-monitored services** that people can actually open and use.
+My focus goes beyond the notebook shipping models into **PostgreSQL, FastAPI, Docker, CI pipelines, and drift-monitored services** that people can actually open and use.
 
 Telkom University, Indonesia
 
