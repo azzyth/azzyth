@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,70:1a3a5c,100:1f6feb&height=140&section=header&text=Alrazzy%20Taufik%20Hussein&fontSize=32&fontColor=ffffff&fontAlignY=55&desc=Data%20Science%20Student%20%7C%20ML%20and%20DL%20Enthusiast&descAlignY=78&descSize=16&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,70:1a3a5c,100:1f6feb&height=140&section=header&text=Alrazzy%20Taufik%20Hussein&fontSize=32&fontColor=ffffff&fontAlignY=55&desc=Machine%20Learning%20Engineer%20%7C%20End-to-End%20ML%20Systems&descAlignY=78&descSize=16&descColor=8b949e" width="100%"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Tabular+ML+%7C+Computer+Vision+%7C+NLP;Kaggle+and+Indonesian+Data+Mining;From+notebook+to+deployed+service)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=End-to-End+ML+Systems+%7C+Tabular%2C+CV+%26+NLP;FastAPI+%C2%B7+Docker+%C2%B7+PostgreSQL+%C2%B7+Drift+Monitoring;From+notebook+to+tested%2C+shipped+service)](https://git.io/typing-svg)
 
 <br/>
 
@@ -20,9 +20,9 @@
 
 ## About Me
 
-I am a Data Science student at Telkom University working mostly on machine learning problems that arrive with real constraints: messy text, imbalanced labels, drifting time series, and leaderboards that do not forgive a leak. Most of what I know comes from Kaggle competitions and Indonesian data-mining contests, where I build the pipeline end to end: parsing, feature engineering, validation design, and ensembling.
+I am a **Machine Learning Engineer** & Data Science student at Telkom University building end-to-end ML systems under real constraints: messy text, imbalanced labels, drifting time series, and zero-leakage validation.
 
-Current focus: pushing the same work past the notebook, into databases, APIs, containers and CI pipelines, so that a model ends up as something people can actually open and use.
+My focus goes beyond the notebook — shipping models into **PostgreSQL, FastAPI, Docker, CI pipelines, and drift-monitored services** that people can actually open and use.
 
 Telkom University, Indonesia
 
