@@ -107,6 +107,7 @@ Telkom University, Indonesia
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Horsey**](https://github.com/azzyth/horsey) | Niche community chat for PC and Android with live camera checks, duplicate-hash and glare scoring, and read-only AniList/GitHub verification | React · Express · Firestore · Capacitor |
 | [**GempaWaspada**](https://github.com/azzyth/gempayo) | Earthquake risk and impact for Indonesia: seismicity rates plus a LightGBM damage-severity classifier with population exposure | Python · LightGBM · FastAPI |
 | [**Dompet**](https://github.com/azzyth/dompet) | Turns Indonesian bank and e-wallet notifications into categorized transactions, with forecasting and drift alerts | Python · PostgreSQL · Docker |
 | [**Game to Study Ratio**](https://github.com/azzyth/gamestu) | Track gaming vs study hours and predict academic risk before a bad grade lands | Next.js · Supabase · FastAPI |
