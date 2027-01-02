@@ -22,7 +22,9 @@
 
 I am a **Machine Learning Engineer** & Data Science student at Telkom University building end-to-end ML systems under real constraints: messy text, imbalanced labels, drifting time series, and zero-leakage validation.
 
-My focus goes beyond the notebook shipping models into **PostgreSQL, FastAPI, Docker, CI pipelines, and drift-monitored services** that people can actually open and use.
+My focus goes beyond the notebook: shipping models into **PostgreSQL, FastAPI, Docker, CI pipelines, and drift-monitored services** that people can actually open and use.
+
+Open to ML / Data Science internships and junior MLE roles.
 
 Telkom University, Indonesia
 
@@ -32,12 +34,12 @@ Telkom University, Indonesia
 
 <div align="center">
 
-| Machine Learning | Vision & Deep Learning | NLP & Deployment |
+| Machine Learning | Vision & Deep Learning | NLP, Ranking & Deployment |
 |:---:|:---:|:---:|
-| Tabular classification & regression | Image classification (ConvNeXt, ResNet) | Transformer fine-tuning (IndoBERT, DeBERTa) |
-| Gradient boosting (LightGBM, CatBoost) | Transfer learning & test-time augmentation | Sentence embeddings & semantic search |
-| Validation design & leak audits | Grad-CAM inspection | TF-IDF & text feature engineering |
-| OOF blending & NNLS ensembles | OCR & document parsing | FastAPI, Docker, GitHub Actions |
+| Tabular classification & regression | Panoptic segmentation (Mask2Former) | Transformer fine-tuning (DeBERTa-v3, IndoBERT) |
+| Gradient boosting (LightGBM, XGBoost, CatBoost) | Foundation-model MIL (DINOv2, SigLIP2, ConvNeXt) | Sequence encoders (Conformer, RoPE) |
+| Validation, shift & label audits (RESI/LOFO) | Orientation, tint & artifact forensics | Learning-to-rank (ListNet, QuerySoftMax, RRF) |
+| Nested OOF stacking & calibrated blending | OCR & document parsing | FastAPI, Docker, GitHub Actions |
 
 </div>
 
@@ -52,7 +54,6 @@ Telkom University, Indonesia
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![MQL5](https://img.shields.io/badge/MQL5-2962FF?style=flat-square&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
 ### Machine Learning & Statistics
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -107,6 +108,7 @@ Telkom University, Indonesia
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**AI Signal Radar**](https://github.com/azzyth/ai-signal-radar) | Live Reddit, HN, and arXiv ingestion with TF-IDF clustering, velocity z-scores, corroboration scoring, PSI topic drift, and PC + Android UI | Python · TF-IDF · PSI · Capacitor |
 | [**RoomPulse**](https://github.com/azzyth/roompulse) | Two-way laptop-phone proximity reminder with Wi-Fi + ggwave room checks, Notion-style context cards via ntfy, and an anti-spam habit predictor | Python · FastAPI · ntfy · PWA |
 | [**Horsey**](https://github.com/azzyth/horsey) | Niche community chat for PC and Android with live camera checks, duplicate-hash and glare scoring, and read-only AniList/GitHub verification | React · Express · Firestore · Capacitor |
 | [**GempaWaspada**](https://github.com/azzyth/gempayo) | Earthquake risk and impact for Indonesia: seismicity rates plus a LightGBM damage-severity classifier with population exposure | Python · LightGBM · FastAPI |
@@ -121,15 +123,17 @@ Telkom University, Indonesia
 
 | Competition | Task | Metric | Result | Repo |
 |:---|:---|:---:|:---:|:---:|
-| [DataVidia 11.0 Task 1](https://github.com/azzyth/datavidia-11) | shipment handling status classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11) |
-| [DataVidia 11.0 Task 2](https://github.com/azzyth/datavidia-11) | Bi-temporal satellite disaster classification | Macro-F1 | participated | [repo](https://github.com/azzyth/datavidia-11) |
-| [DataVidia 11.0 Task 3](https://github.com/azzyth/datavidia-11) | Stateful cipher program induction | Accuracy@2 | participated | [repo](https://github.com/azzyth/datavidia-11) |
-| [DataVidia 11.0 Task 4](https://github.com/azzyth/datavidia-11) | Panoptic segmentation under domain shift | Panoptic Quality | participated | [repo](https://github.com/azzyth/datavidia-11) |
-| [ADIKARA 2026](https://github.com/azzyth/adikara) | Tweet likes prediction | RMSLE | 20 / 55 | [repo](https://github.com/azzyth/adikara) |
-| [Lomba Data IPB](https://github.com/azzyth/intelligo-ai-course-advisor) | AI course advisor | NDCG@5 | 27 / 42 | [repo](https://github.com/azzyth/intelligo-ai-course-advisor) |
+| [DataVidia 11.0 Task 1](https://github.com/azzyth/datavidia-11/tree/main/task1-tabular) | Shipment handling status classification | Macro-F1 | 111 / 213 | [repo](https://github.com/azzyth/datavidia-11-task1) |
+| [DataVidia 11.0 Task 2](https://github.com/azzyth/datavidia-11/tree/main/task2-satellite) | Bi-temporal satellite disaster classification | Macro-F1 | 127 / 200 | [repo](https://github.com/azzyth/datavidia-11/tree/main/task2-satellite) |
+| [DataVidia 11.0 Task 3](https://github.com/azzyth/datavidia-11/tree/main/task3-cipher) | Stateful cipher program induction | Accuracy@2 | 147 / 162 | [repo](https://github.com/azzyth/datavidia-11/tree/main/task3-cipher) |
+| [DataVidia 11.0 Task 4](https://github.com/azzyth/datavidia-11/tree/main/task4-panoptic) | Panoptic segmentation under domain shift | Panoptic Quality | 120 / 126 | [repo](https://github.com/azzyth/datavidia-11/tree/main/task4-panoptic) |
 | [DATASCAPE 2026](https://github.com/azzyth/datascape-package-condition-classification) | Package condition classification | Macro-F1 | 67 / 90 | [repo](https://github.com/azzyth/datascape-package-condition-classification) |
-| [Kaggle Datathon](https://github.com/azzyth/kaggle-wikipedia-click-prediction) | Wikipedia next-click prediction | Ranking | 126 / 282 | [repo](https://github.com/azzyth/kaggle-wikipedia-click-prediction) |
-| [Kaggle Datathon](https://github.com/azzyth/kaggle-traffic-speed-forecasting) | Traffic speed forecasting | RMSE | 234 / 276 | [repo](https://github.com/azzyth/kaggle-traffic-speed-forecasting) |
+| [HoloMine Task 2](https://github.com/azzyth/holomine-property-price-prediction) | Property price prediction from sales text | MAE | 55 / 61 | [repo](https://github.com/azzyth/holomine-property-price-prediction) |
+| [HoloMine Task 1](https://github.com/azzyth/holomine-breast-cancer-classification) | Mammogram breast cancer classification | Macro-F1 | 20 / 64 | [repo](https://github.com/azzyth/holomine-breast-cancer-classification) |
+| [ADIKARA 2026](https://github.com/azzyth/adikara) | Tweet likes prediction | RMSLE | 20 / 55 | [repo](https://github.com/azzyth/adikara) |
+| [MineToday 2026 (IPB)](https://github.com/azzyth/intelligo-ai-course-advisor) | AI course advisor | NDCG@5 | 35 / 42 | [repo](https://github.com/azzyth/intelligo-ai-course-advisor) |
+| [Kaggle Datathon Task 2](https://github.com/azzyth/kaggle-wikipedia-click-prediction) | Wikipedia next-click prediction | Accuracy | 126 / 282 | [repo](https://github.com/azzyth/kaggle-wikipedia-click-prediction) |
+| [Kaggle Datathon Task 1](https://github.com/azzyth/kaggle-traffic-speed-forecasting) | Traffic speed forecasting | MSE | 234 / 276 | [repo](https://github.com/azzyth/kaggle-traffic-speed-forecasting) |
 | [JOINTS UGM 2026](https://github.com/azzyth/gempayo) | Earthquake risk & impact | Macro-F1 | hackathon | [repo](https://github.com/azzyth/gempayo) |
 | [ADIKARA 2026 Entrepreneurship](https://github.com/azzyth/winter-ikimase) | AlgoEdge XAUUSD M5 EA & backtest | Return | hackathon | [repo](https://github.com/azzyth/winter-ikimase) |
 
@@ -139,20 +143,20 @@ Telkom University, Indonesia
 
 Revisited ten past Kaggle competitions with stricter validation splits, leak and orientation audits, and metric-aligned losses. Full writeups live in [kaggle-post-mortems](https://github.com/azzyth/kaggle-post-mortems).
 
-| Competition | Metric | Rank | Previous LB (pub / priv) | Post-Mortem | Late LB Rank | Source | Writeup |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [DataVidia 11.0 Task 1](https://www.kaggle.com/competitions/task-1-datavidia-11-0) | Macro-F1 | 111 / 213 | 0.59765 / 0.59674 | 0.62857 | n/a | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/01-datavidia-task1-shipment-logistics) |
-| [DataVidia 11.0 Task 2](https://www.kaggle.com/competitions/task-2-datavidia-11-0) | Macro-F1 | 127 / 200 | 0.25892 / 0.27565 | 0.47656 / 0.46946 | 57 / 200 (+70) | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/02-datavidia-task2-world-phenomena) |
-| [DataVidia 11.0 Task 3](https://www.kaggle.com/competitions/task-3-datavidia-11-0) | Accuracy@2 | 147 / 162 | 0.27446 / 0.22522 | 0.68297 / 0.64194 | 68 / 162 (+79) | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/03-datavidia-task3-cipher-induction) |
-| [DataVidia 11.0 Task 4](https://www.kaggle.com/competitions/task-4-datavidia) | Panoptic Quality | 120 / 126 | 0.09404 / 0.09817 | 0.34566 / 0.34102 | 41 / 126 (+79) | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/04-datavidia-task4-blind-segmentation) |
-| [DATASCAPE 2026](https://www.kaggle.com/competitions/datascape-2026-data-mining-competition) | Macro-F1 | 67 / 90 | 0.79539 / 0.75150 | 0.89679 / 0.85085 | 17 / 90 (+50) | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/05-datascape-2026-package-qc) |
-| [HoloMine Task 2: Property Price](https://www.kaggle.com/competitions/holomine-property-price-prediction-from-sales-desc-task-2) | MAE | 55 / 61 | 418,644 / 401,000 | 342,959 / 337,064 | 11 / 61 (+44) | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/06-holomine-task2-property-price) |
-| [HoloMine Task 1: Breast Cancer](https://www.kaggle.com/competitions/holomine-breasts-cancer-classification-task-1) | Macro-F1 | 20 / 64 | 0.657 (pub) | 0.7682 / 0.8573* | n/a | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/07-holomine-task1-breast-cancer) |
-| [MineToday 2026](https://www.kaggle.com/competitions/mine-today-data-mining-competition-it-today-2026) | NDCG@5 | 35 / 42 | 0.64992 / 0.65268 | 0.67252 | n/a | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/08-minetoday-2026-course-advisor) |
-| [Datathon Task 2: Wiki Click](https://www.kaggle.com/competitions/datathon-task-2) | Accuracy | 126 / 282 | 0.475 / 0.479 | 0.87111 | n/a | 5-fold GroupCV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/09-datathon-task2-wiki-click) |
-| [Datathon Task 1: Traffic Speed](https://www.kaggle.com/competitions/datathon-task-1) | MSE | 234 / 276 | 57.798 / 57.155 | 31.719 (est. ~35.46) | n/a | 3-fold CV (closed) | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/10-datathon-task1-traffic-speed) |
+| Competition | Metric | Orig Rank | Previous LB (pub / priv) | Post-Mortem | Late Rank |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [DataVidia 11.0 Task 1](https://github.com/azzyth/kaggle-post-mortems/tree/main/01-datavidia-task1-shipment-logistics) | Macro-F1 | 111 / 213 | 0.59765 / 0.59674 | 0.62857 (5-fold CV) | n/a |
+| [DataVidia 11.0 Task 2](https://github.com/azzyth/kaggle-post-mortems/tree/main/02-datavidia-task2-world-phenomena) | Macro-F1 | 127 / 200 | 0.25892 / 0.27565 | 0.47656 / 0.46946 (late LB) | 57 / 200 (+70) |
+| [DataVidia 11.0 Task 3](https://github.com/azzyth/kaggle-post-mortems/tree/main/03-datavidia-task3-cipher-induction) | Accuracy@2 | 147 / 162 | 0.27446 / 0.22522 | 0.68297 / 0.64194 (late LB) | 68 / 162 (+79) |
+| [DataVidia 11.0 Task 4](https://github.com/azzyth/kaggle-post-mortems/tree/main/04-datavidia-task4-blind-segmentation) | Panoptic Quality | 120 / 126 | 0.09404 / 0.09817 | 0.34566 / 0.34102 (late LB) | 41 / 126 (+79) |
+| [DATASCAPE 2026](https://github.com/azzyth/kaggle-post-mortems/tree/main/05-datascape-2026-package-qc) | Macro-F1 | 67 / 90 | 0.79539 / 0.75150 | 0.89679 / 0.85085 (late LB) | 17 / 90 (+50) |
+| [HoloMine Task 2](https://github.com/azzyth/kaggle-post-mortems/tree/main/06-holomine-task2-property-price) | MAE | 55 / 61 | 418,644 / 401,000 | 342,959 / 337,064 (late LB) | 11 / 61 (+44) |
+| [HoloMine Task 1](https://github.com/azzyth/kaggle-post-mortems/tree/main/07-holomine-task1-breast-cancer) | Macro-F1 | 20 / 64 | 0.657 (pub) | 0.7682 / 0.8573* (5-fold CV) | n/a |
+| [MineToday 2026](https://github.com/azzyth/kaggle-post-mortems/tree/main/08-minetoday-2026-course-advisor) | NDCG@5 | 35 / 42 | 0.64992 / 0.65268 | 0.67252 (5-fold CV) | n/a |
+| [Datathon Task 2](https://github.com/azzyth/kaggle-post-mortems/tree/main/09-datathon-task2-wiki-click) | Accuracy | 126 / 282 | 0.475 / 0.479 | 0.87111 (5-fold GroupCV) | n/a |
+| [Datathon Task 1](https://github.com/azzyth/kaggle-post-mortems/tree/main/10-datathon-task1-traffic-speed) | MSE | 234 / 276 | 57.798 / 57.155 | 31.719 (est. ~35.46, closed) | n/a |
 
-<sub>*HoloMine Task 1 shows pure-vision Q=75 CV (`0.7682`) and hybrid Stage-1+2 CV (`0.8573`). Lower is better for MAE and MSE. Late LB ranks are placed directly against each competition's final private leaderboard. Late submissions are closed on Datathon Task 1, so `~35.46` is difficulty-calibrated from test vs CV windows.</sub>
+<sub>*HoloMine Task 1 shows pure-vision Q=75 CV (`0.7682`) and hybrid Stage-1+2 CV (`0.8573`). Lower is better for MAE and MSE. Late ranks are placed against each competition's final private leaderboard. Late submissions are closed on Datathon Task 1, so `~35.46` is difficulty-calibrated from test vs CV windows.</sub>
 
 <br/>
 
