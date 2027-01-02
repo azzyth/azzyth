@@ -135,6 +135,27 @@ Telkom University, Indonesia
 
 <br/>
 
+## Improved Post-Mortem
+
+Revisited ten past Kaggle competitions with stricter validation splits, leak and orientation audits, and metric-aligned losses. Full writeups live in [kaggle-post-mortems](https://github.com/azzyth/kaggle-post-mortems).
+
+| Competition | Metric | Rank | Previous LB (pub / priv) | Post-Mortem | Source | Writeup |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| [DataVidia 11.0 Task 1](https://www.kaggle.com/competitions/task-1-datavidia-11-0) | Macro-F1 | 111 / 213 | 0.59765 / 0.59674 | 0.62857 | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/01-datavidia-task1-shipment-logistics) |
+| [DataVidia 11.0 Task 2](https://www.kaggle.com/competitions/task-2-datavidia-11-0) | Macro-F1 | 127 / 200 | 0.25892 / 0.27565 | 0.47656 / 0.46946 | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/02-datavidia-task2-world-phenomena) |
+| [DataVidia 11.0 Task 3](https://www.kaggle.com/competitions/task-3-datavidia-11-0) | Accuracy@2 | 147 / 162 | 0.27446 / 0.22522 | 0.68297 / 0.64194 | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/03-datavidia-task3-cipher-induction) |
+| [DataVidia 11.0 Task 4](https://www.kaggle.com/competitions/task-4-datavidia) | Panoptic Quality | 120 / 126 | 0.09404 / 0.09817 | 0.34566 / 0.34102 | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/04-datavidia-task4-blind-segmentation) |
+| [DATASCAPE 2026](https://www.kaggle.com/competitions/datascape-2026-data-mining-competition) | Macro-F1 | 67 / 90 | 0.79539 / 0.75150 | 0.89679 / 0.85085 | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/05-datascape-2026-package-qc) |
+| [HoloMine Task 2: Property Price](https://www.kaggle.com/competitions/holomine-property-price-prediction-from-sales-desc-task-2) | MAE | 55 / 61 | 418,644 / 401,000 | 342,959 / 337,064 | late LB | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/06-holomine-task2-property-price) |
+| [HoloMine Task 1: Breast Cancer](https://www.kaggle.com/competitions/holomine-breasts-cancer-classification-task-1) | Macro-F1 | 20 / 64 | 0.657 (pub) | 0.7682 / 0.8573* | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/07-holomine-task1-breast-cancer) |
+| [MineToday 2026](https://www.kaggle.com/competitions/mine-today-data-mining-competition-it-today-2026) | NDCG@5 | 35 / 42 | 0.64992 / 0.65268 | 0.67252 | 5-fold CV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/08-minetoday-2026-course-advisor) |
+| [Datathon Task 2: Wiki Click](https://www.kaggle.com/competitions/datathon-task-2) | Accuracy | 126 / 282 | 0.475 / 0.479 | 0.87111 | 5-fold GroupCV | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/09-datathon-task2-wiki-click) |
+| [Datathon Task 1: Traffic Speed](https://www.kaggle.com/competitions/datathon-task-1) | MSE | 234 / 276 | 57.798 / 57.155 | 31.719 (est. ~35.46) | 3-fold CV (closed) | [post-mortem](https://github.com/azzyth/kaggle-post-mortems/tree/main/10-datathon-task1-traffic-speed) |
+
+<sub>*HoloMine Task 1 shows pure-vision Q=75 CV (`0.7682`) and hybrid Stage-1+2 CV (`0.8573`). Lower is better for MAE and MSE. Late submissions are closed on Datathon Task 1, so `~35.46` is difficulty-calibrated from test vs CV windows.</sub>
+
+<br/>
+
 ## GitHub Analytics
 
 <div align="center">
